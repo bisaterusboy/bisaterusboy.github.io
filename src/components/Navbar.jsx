@@ -1,5 +1,5 @@
 import "../assets/css/navbar.css";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faFacebook, faTiktok, faYoutube, faInstagram } from "@fortawesome/free-brands-svg-icons";
@@ -9,9 +9,11 @@ import eLogo from "../assets/img/eslog1.png";
 
 
 function Navbar() {
+  const location = useLocation();
   const [isDarkMode, setIsDarkMode] = useState(false);
   const [showNavbar, setShowNavbar] = useState(true);
   const [lastScrollTop, setLastScrollTop] = useState(0);
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   // Initialize dark mode based on system preference or stored preference
   useEffect(() => {
@@ -95,10 +97,9 @@ function Navbar() {
           <button
             className="navbar-toggler"
             type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarNav"
+            onClick={() => setIsMenuOpen((prev) => !prev)}
             aria-controls="navbarNav"
-            aria-expanded="false"
+            aria-expanded={isMenuOpen}
             aria-label="Toggle navigation"
             style={{ 
               borderColor: 'var(--border-color)',
@@ -108,20 +109,32 @@ function Navbar() {
             <span className="navbar-toggler-icon"></span>
           </button>
           
-          <div className="collapse navbar-collapse" id="navbarNav">
-            <ul className="navbar-nav mx-auto mb-2 mb-lg-0">
+          <div className={`collapse navbar-collapse ${isMenuOpen ? 'show' : ''}`} id="navbarNav">
+            <ul className="navbar-nav mx-auto mb-2 mb-lg-0 nav-menu-list">
               <li className="nav-item">
-                <Link className="nav-link fw-bold text-decoration-none" to="/" style={{ color: 'var(--text-primary)', transition: 'color 0.3s ease' }}>
+                <Link
+                  className={`nav-link nav-menu-link fw-semibold text-decoration-none ${location.pathname === '/' ? 'active' : ''}`}
+                  to="/"
+                  onClick={() => setIsMenuOpen(false)}
+                >
                   Beranda
                 </Link>
               </li>
               <li className="nav-item">
-                <Link className="nav-link fw-bold text-decoration-none" to="/about" style={{ color: 'var(--text-primary)', transition: 'color 0.3s ease' }}>
+                <Link
+                  className={`nav-link nav-menu-link fw-semibold text-decoration-none ${location.pathname === '/about' ? 'active' : ''}`}
+                  to="/about"
+                  onClick={() => setIsMenuOpen(false)}
+                >
                   Tentang Kami
                 </Link>
               </li>
               <li className="nav-item">
-                <Link className="nav-link fw-bold text-decoration-none" to="/services" style={{ color: 'var(--text-primary)', transition: 'color 0.3s ease' }}>
+                <Link
+                  className={`nav-link nav-menu-link fw-semibold text-decoration-none ${location.pathname === '/services' ? 'active' : ''}`}
+                  to="/services"
+                  onClick={() => setIsMenuOpen(false)}
+                >
                   Layanan & Produk
                 </Link>
               </li>
@@ -136,7 +149,11 @@ function Navbar() {
                 </Link>
               </li> */}
               <li className="nav-item">
-                <Link className="nav-link fw-bold text-decoration-none" to="/contact" style={{ color: 'var(--text-primary)', transition: 'color 0.3s ease' }}>
+                <Link
+                  className={`nav-link nav-menu-link fw-semibold text-decoration-none ${location.pathname === '/contact' ? 'active' : ''}`}
+                  to="/contact"
+                  onClick={() => setIsMenuOpen(false)}
+                >
                   Kontak
                 </Link>
               </li>
@@ -147,7 +164,7 @@ function Navbar() {
               </li>  */}
             </ul>
             
-            <ul className="navbar-nav align-items-lg-center">
+            <ul className="navbar-nav flex-row align-items-center justify-content-center justify-content-lg-end gap-2 nav-social-list">
               {/* <li className="nav-item me-lg-2">
                 <button
                   type="button"
@@ -162,11 +179,10 @@ function Navbar() {
               </li> */}
               <li className="nav-item">
                 <a
-                  className="nav-link fw-bold text-decoration-none"
+                  className="nav-link nav-social-link text-decoration-none"
                   href="https://www.facebook.com/mitracomindramayu"
                   target="_blank"
                   rel="noopener noreferrer"
-                  style={{ color: 'var(--text-primary)', transition: 'color 0.3s ease' }}
                   title="Facebook"
                 >
                   <FontAwesomeIcon icon={faFacebook} />
@@ -174,11 +190,10 @@ function Navbar() {
               </li>
               <li className="nav-item">
                 <a
-                  className="nav-link fw-bold text-decoration-none"
+                  className="nav-link nav-social-link text-decoration-none"
                   href="https://www.instagram.com/mitracom.id/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  style={{ color: 'var(--text-primary)', transition: 'color 0.3s ease' }}
                   title="Instagram"
                 >
                   <FontAwesomeIcon icon={faInstagram} />
@@ -186,11 +201,10 @@ function Navbar() {
               </li>
               <li className="nav-item">
                 <a
-                  className="nav-link fw-bold text-decoration-none"
+                  className="nav-link nav-social-link text-decoration-none"
                   href="https://www.tiktok.com/@mitracom.id"
                   target="_blank"
                   rel="noopener noreferrer"
-                  style={{ color: 'var(--text-primary)', transition: 'color 0.3s ease' }}
                   title="TikTok"
                 >
                   <FontAwesomeIcon icon={faTiktok} />
@@ -198,11 +212,10 @@ function Navbar() {
               </li>
               <li className="nav-item">
                 <a
-                  className="nav-link fw-bold text-decoration-none"
+                  className="nav-link nav-social-link text-decoration-none"
                   href="https://www.youtube.com/@mitracom_id"
                   target="_blank"
                   rel="noopener noreferrer"
-                  style={{ color: 'var(--text-primary)', transition: 'color 0.3s ease' }}
                   title="YouTube"
                 >
                   <FontAwesomeIcon icon={faYoutube} />
