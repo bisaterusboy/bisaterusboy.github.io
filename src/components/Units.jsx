@@ -147,15 +147,15 @@ function Units() {
       id: 1,
       name: '',//nama layanan
       logo: 'a',
-      price: 'Rp. 120.000,-',
-      speed: '',//kecepatan layanan
+      price: 'Rp. 120.000',
+      speed: '20 Mbps *',
       features: [
-        'Home Broadband',
-        'Up To 20 Mbps',
-        'Tanpa FUP',
-        'Unlimited Download',
-        'Unlimited Upload',
-        'S&K Berlaku'
+      "Home Broadband Kecepatan Tinggi",
+      "Tanpa Batas Kuota (Tanpa FUP)",
+      "Unlimited Download & Upload",
+      "Ideal untuk 2 - 4 Perangkat",
+      "Dukungan Teknis 24/7",
+      "S&K Berlaku"
       ],
       whatsapp: 'https://wa.me/6287727999117?text=Hallo, saya tertarik ingin memesan layanan Classic',
       color: 'secondary',
@@ -165,15 +165,15 @@ function Units() {
       id: 2,
       name: '',//nama layanan
       logo: 'b',
-      price: 'Rp. 165.000,-',
-      speed: '',//kecepatan layanan
+      price: 'Rp. 165.000',
+      speed: '30 Mbps *',
       features: [
-        'Home Broadband',
-        'Up To 30 Mbps',
-        'Tanpa FUP',
-        'Unlimited Download',
-        'Unlimited Upload',
-        'S&K Berlaku'
+        "Home Broadband Super Cepat",
+        "Tanpa Batas Kuota (Tanpa FUP)",
+        "Streaming Full HD Lancar",
+        "Ideal untuk 4 - 6 Perangkat",
+        "Dukungan Teknis 24/7",
+        "S&K Berlaku"
       ],
       whatsapp: 'https://wa.me/6287727999117?text=Hallo, saya tertarik ingin memesan layanan Bronze',
       color: 'secondary',
@@ -183,15 +183,15 @@ function Units() {
       id: 3,
       name: '', //nama layanan
       logo: 'c',
-      price: 'Rp. 199.000,-',
-      speed: '',//kecepatan layanan
+      price: 'Rp. 199.000',
+      speed: '50 Mbps *',
       features: [
-        'Home Broadband',
-        'Up To 50 Mbps',
-        'Tanpa FUP',
-        'Unlimited Download',
-        'Unlimited Upload',
-        'S&K Berlaku'
+        "Home Broadband Ultra Cepat",
+        "Tanpa Batas Kuota (Tanpa FUP)",
+        "Gaming Rendah Latency & 4K Stream",
+        "Ideal untuk 6 - 10 Perangkat",
+        "Dukungan Teknis 24/7",
+        "S&K Berlaku"
       ],
       whatsapp: 'https://wa.me/6287727999117?text=Hallo, saya tertarik ingin memesan layanan Silver',
       color: 'accent',
@@ -202,14 +202,13 @@ function Units() {
       name: '',//nama layanan
       logo: 'd',
       price: 'Rp. 249.000',
-      speed: '',//kecepatan layanan
+      speed: '100 Mbps *',
       features: [
-        'Home Broadband',
-        'Up To 100 Mbps',
-        'Tanpa FUP',
-        'Unlimited Download',
-        'Unlimited Upload',
-        'S&K Berlaku'
+        "Performa Maksimal Kelas Bisnis",
+        "Tanpa Batas Kuota (Tanpa FUP)",
+        "Download & Upload Berkas Berat Instan",
+        "Banyak Perangkat Tanpa Hambatan",
+        "Dukungan Teknis 24/7","S&K Berlaku"
       ],
       whatsapp: 'https://wa.me/6287727999117?text=Hallo, saya tertarik ingin memesan layanan Gold',
       color: 'secondary',
@@ -331,7 +330,7 @@ function Units() {
                           // alt={`${pkg.name || 'Paket'} Logo`}
                           style={{
                             width: '100%',
-                            height: '',
+                            height: '100%',
                             objectFit: 'contain',
                             transition: 'all 0.3s ease'
                           }}
@@ -353,34 +352,55 @@ function Units() {
                       </span>
                     </div>
                   ) : null}
-                                    {/* Logo Section */}
+                 {/* Logo Section */}
 
-                  {pkg.speed ? (
-                    <div className="text-center my-4">
-                      <div className="display-6 fw-bold mb-1" style={{ 
+                  <div className="text-center mb-2">
+                    {pkg.speed && (
+                      <div
+                        className="d-inline-flex align-items-center justify-content-center  fw-bold"
+                        style={{
+                          // background: 'rgba(255,255,255,0.22)',
+                          // border: '1px solid rgba(255,255,255,0.45)',
+                          // color: 'white',
+                          fontSize: '1.5rem',
+                          // letterSpacing: '0.3px',
+                          // textShadow: '0 1px 2px rgba(0,0,0,0.2)'
+                        }}
+                      >
+                        <span>{pkg.speed}</span>
+                      </div>
+                    )}
+                    <div
+                      className="py-2 my-2"
+                      style={{
+                        borderTop: '1px dashed rgba(255,255,255,0.35)',
+                        borderBottom: '1px dashed rgba(255,255,255,0.35)'
+                      }}
+                    >
+                      <div className="h2 fw-bold mb-1" style={{ 
                         color: 'white',
                         textShadow: '2px 2px 4px rgba(0,0,0,0.3)'
                       }}>
-                        {pkg.speed.replace(' (Up to*)', '')}
+                        {pkg.price}
                       </div>
+                      <div className="small" style={{ color: 'rgba(255,255,255,0.8)' }}>/ bulan</div>
                     </div>
-                  ) : null}
-                  <div className="text-center mb-4">
-                    <div className="h2 fw-bold mb-0" style={{ 
-                      color: 'white',
-                      textShadow: '2px 2px 4px rgba(0,0,0,0.3)'
-                    }}>
-                      {pkg.price}
-                    </div>
-                    <div className="small" style={{ color: 'rgba(255,255,255,0.8)' }}></div>
                   </div>
-                  <ul className="text-center mb-4">
+                  <ul className="text-start list-unstyled mb-4 px-0 flex-grow-1">
                     {pkg.features.map((feature, featureIndex) => (
-                      <li key={featureIndex} className="d-flex align-items-center mb-3">
-                        <span className="me-3" style={{ color: '#4ade80', fontSize: '1.2rem' }}>
-                          <Icon iconClass="bi bi-check-circle-fill" />
+                      <li key={featureIndex} className="d-flex align-items-start mb-3">
+                        <span
+                          className="me-2 d-inline-flex align-items-center justify-content-center flex-shrink-0"
+                          style={{ color: '#4ade80', width: '20px', height: '21px',}}
+                        >
+                          <Icon iconClass="bi bi-check-circle-fill" size="fs-6" />
                         </span>
-                        <span className="small" style={{ color: 'rgba(255,255,255,0.9)' }}>{feature}</span>
+                        <span
+                          className="small"
+                          style={{ color: 'rgba(255,255,255,0.92)', lineHeight: '1.45' }}
+                        >
+                          {feature}
+                        </span>
                       </li>
                     ))}
                   </ul>
@@ -517,31 +537,89 @@ function Units() {
 
       
       {/* FAQ Section */}
-      <section className="py-5">
+      <section className="py-5" style={{ backgroundColor: '#f8fafc' }}>
         <div className="container">
-          <h2 className="fw-bold mb-4">*Frequently Asked Questions (FAQ)*</h2>
-          <div className="d-flex flex-column gap-3">
+          <div className="text-center mb-5">
+            <span
+              className="badge rounded-pill px-3 py-2 mb-2 fw-semibold"
+              style={{
+                backgroundColor: 'rgba(13, 110, 253, 0.1)',
+                color: '#0d6efd',
+                letterSpacing: '0.5px'
+              }}
+            >
+              <Icon iconClass="bi bi-question-circle-fill" />
+              <span className="ms-2">PUSAT BANTUAN</span>
+            </span>
+            <h2 className="fw-bold mb-2" style={{ color: '#0f172a' }}>
+              Sering Ditanyakan (FAQ)
+            </h2>
+            <p className="text-secondary mb-0">
+              Temukan jawaban cepat seputar pendaftaran, instalasi, pembayaran, dan layanan internet Mitracom.
+            </p>
+          </div>
+
+          <div className="d-flex flex-column gap-3 mx-auto" style={{ maxWidth: '860px' }}>
             {faqs.map((faq, idx) => {
               const isOpen = openFaq === idx;
               return (
                 <div
                   key={idx}
-                  className="bg-white border rounded-3 shadow-sm overflow-hidden"
+                  className="bg-white rounded-4 overflow-hidden"
+                  style={{
+                    border: isOpen ? '1px solid #0d6efd' : '1px solid #e2e8f0',
+                    boxShadow: isOpen
+                      ? '0 10px 25px rgba(13, 110, 253, 0.08)'
+                      : '0 2px 8px rgba(15, 23, 42, 0.04)',
+                    transition: 'all 0.25s ease'
+                  }}
                 >
                   <button
                     type="button"
-                    className="w-100 btn text-start d-flex justify-content-between align-items-center px-4 py-3 fw-semibold text-dark border-0 bg-transparent"
+                    className="w-100 btn text-start d-flex justify-content-between align-items-center px-4 py-3 fw-semibold border-0 bg-transparent"
+                    style={{ color: isOpen ? '#0d6efd' : '#1e293b' }}
                     onClick={() => setOpenFaq(isOpen ? null : idx)}
                     aria-expanded={isOpen}
                   >
-                    <span>{faq.question}</span>
-                    <Icon
-                      iconClass={isOpen ? "bi bi-chevron-up" : "bi bi-chevron-down"}
-                      size="fs-6"
-                    />
+                    <div className="d-flex align-items-center gap-3 pe-3">
+                      <span
+                        className="d-inline-flex align-items-center justify-content-center rounded-circle flex-shrink-0 fw-bold small"
+                        style={{
+                          width: '32px',
+                          height: '32px',
+                          backgroundColor: isOpen ? '#0d6efd' : '#f1f5f9',
+                          color: isOpen ? '#ffffff' : '#475569',
+                          transition: 'all 0.25s ease'
+                        }}
+                      >
+                        {idx + 1}
+                      </span>
+                      <span>{faq.question}</span>
+                    </div>
+                    <span
+                      className="d-inline-flex align-items-center justify-content-center rounded-circle flex-shrink-0"
+                      style={{
+                        width: '30px',
+                        height: '30px',
+                        backgroundColor: isOpen ? 'rgba(13, 110, 253, 0.1)' : '#f8fafc',
+                        color: isOpen ? '#0d6efd' : '#64748b'
+                      }}
+                    >
+                      <Icon
+                        iconClass={isOpen ? "bi bi-chevron-up" : "bi bi-chevron-down"}
+                        size="fs-6"
+                      />
+                    </span>
                   </button>
                   {isOpen && (
-                    <div className="px-4 pb-3 text-secondary">
+                    <div
+                      className="px-4 pb-4 pt-2 text-secondary"
+                      style={{
+                        borderTop: '1px solid #f1f5f9',
+                        paddingLeft: '4.25rem',
+                        lineHeight: '1.65'
+                      }}
+                    >
                       {faq.answer}
                     </div>
                   )}
