@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import "../assets/css/priceList.css";
 import '../assets/css/PathnetSlider.css';
@@ -72,6 +73,31 @@ const Icon = ({ iconClass, size = "fs-6" }) => {
 };
 
 function Units() {
+  const [openFaq, setOpenFaq] = useState(null);
+
+  const faqs = [
+    {
+      question: "Bagaimana cara berlangganan layanan internet Mitraxcon?",
+      answer: "Anda dapat memilih paket layanan yang sesuai di halaman ini lalu klik tombol pesan untuk terhubung langsung dengan tim kami melalui WhatsApp, atau hubungi nomor sales kami untuk konsultasi dan pendaftaran.",
+    },
+    {
+      question: "Berapa lama proses instalasi setelah pendaftaran?",
+      answer: "Proses instalasi umumnya memakan waktu 1–3 hari kerja setelah pendaftaran dan verifikasi lokasi/cakupan jaringan selesai dilakukan.",
+    },
+    {
+      question: "Metode pembayaran apa saja yang tersedia?",
+      answer: "Kami menyediakan berbagai metode pembayaran yang mudah, termasuk transfer bank, virtual account, dan pembayaran melalui kanal resmi yang diinformasikan saat tagihan diterbitkan.",
+    },
+    {
+      question: "Bagaimana jika terjadi gangguan koneksi internet?",
+      answer: "Tim Customer Support dan NOC kami siap melayani 24/7. Anda dapat langsung menghubungi kami melalui WhatsApp atau telepon untuk penanganan dan pengecekan teknis secepatnya.",
+    },
+    {
+      question: "Apakah tersedia layanan Dedicated Internet 1:1 dengan SLA?",
+      answer: "Ya, kami menyediakan layanan Dedicated Internet 1:1 dengan jaminan SLA untuk kebutuhan bisnis, kantor, maupun instansi. Hubungi tim sales kami untuk penawaran khusus.",
+    },
+  ];
+
   // --- Services Section ---
   const services = [
     {
@@ -478,6 +504,42 @@ function Units() {
       </section>
 
       
+      {/* FAQ Section */}
+      <section className="py-5">
+        <div className="container">
+          <h2 className="fw-bold mb-4">Sering Ditanyakan (FAQ)</h2>
+          <div className="d-flex flex-column gap-3">
+            {faqs.map((faq, idx) => {
+              const isOpen = openFaq === idx;
+              return (
+                <div
+                  key={idx}
+                  className="bg-white border rounded-3 shadow-sm overflow-hidden"
+                >
+                  <button
+                    type="button"
+                    className="w-100 btn text-start d-flex justify-content-between align-items-center px-4 py-3 fw-semibold text-dark border-0 bg-transparent"
+                    onClick={() => setOpenFaq(isOpen ? null : idx)}
+                    aria-expanded={isOpen}
+                  >
+                    <span>{faq.question}</span>
+                    <Icon
+                      iconClass={isOpen ? "bi bi-chevron-up" : "bi bi-chevron-down"}
+                      size="fs-6"
+                    />
+                  </button>
+                  {isOpen && (
+                    <div className="px-4 pb-3 text-secondary">
+                      {faq.answer}
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="modern-cta-section">
         <div className="container">
