@@ -11,5 +11,5 @@ createRoot(document.getElementById('root')).render(
   </StrictMode>,
 )
 
-// Digital Copyright Signature (mitraxcon | github.com/kanggawe)
+
 window.__COPYRIGHT_SIGNATURE__ = atob("Q29weXJpZ2h0IChjKSAyMDI2IG1pdHJheGNvbiB8IGdpdGh1Yi5jb20va2FuZ2dhd2U=");
