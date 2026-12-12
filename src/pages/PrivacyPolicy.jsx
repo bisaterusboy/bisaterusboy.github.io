@@ -84,7 +84,7 @@ function PrivacyPolicy() {
           </div>
 
           {/* Main Privacy Policy Document */}
-          <div className="col-lg-8">
+          <div className="col-center-lg-8">
             <div className="privacy-document-card">
               {/* Introduction Callout */}
               <div className="privacy-intro-box">
@@ -363,38 +363,7 @@ function PrivacyPolicy() {
                 </p>
               </div>
 
-              {/* Section 8: Penggunaan Internal
-              <div id="penggunaan-internal" className="privacy-section-block">
-                <div className="privacy-section-header">
-                  <div className="section-icon-badge">
-                    <i className="bi bi-person-badge"></i>
-                  </div>
-                  <h3 className="privacy-section-title">Penggunaan Internal</h3>
-                </div>
-                <p className="privacy-paragraph">
-                  Mitracom Support ditujukan untuk penggunaan internal oleh karyawan dan personel yang berwenang di PT. Mitracom Solusi Teknologi.
-                </p>
-                <p className="privacy-paragraph">
-                  Informasi yang diproses melalui aplikasi digunakan untuk mendukung kegiatan dan kebutuhan pekerjaan serta operasional perusahaan.
-                </p>
-              </div> */}
-
-              {/* Section 9: Hak Pengguna
-              <div id="hak-pengguna" className="privacy-section-block">
-                <div className="privacy-section-header">
-                  <div className="section-icon-badge">
-                    <i className="bi bi-person-check"></i>
-                  </div>
-                  <h3 className="privacy-section-title">Hak Pengguna</h3>
-                </div>
-                <p className="privacy-paragraph">
-                  Pengguna dapat meminta informasi mengenai pemrosesan data pribadi melalui Mitracom Support atau menyampaikan pertanyaan terkait privasi kepada Kami melalui kontak yang tersedia.
-                </p>
-                <p className="privacy-paragraph">
-                  Pengguna juga dapat mengatur izin akses aplikasi, termasuk izin lokasi, melalui pengaturan perangkat Android.
-                </p>
-              </div> */}
-
+              
               {/* Section 10: Perubahan Kebijakan Privasi */}
               <div id="perubahan-kebijakan" className="privacy-section-block">
                 <div className="privacy-section-header">

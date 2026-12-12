@@ -78,7 +78,7 @@ function Units() {
   const faqs = [
     {
       question: "1. Bagaimana cara berlangganan internet Mitracom?",
-      answer: "Pilih paket internet yang sesuai dengan kebutuhan Anda, lalu klik tombol **Pesan Sekarang**. Anda akan diarahkan ke WhatsApp admin Mitracom untuk melanjutkan pendaftaran. Admin kami akan membantu proses pendaftaran hingga pemasangan dan aktivasi internet selesai.",
+      answer: "Pilih paket internet yang sesuai dengan kebutuhan Anda, lalu klik tombol Pesan Sekarang. Anda akan diarahkan ke WhatsApp admin Mitracom untuk melanjutkan pendaftaran. Admin kami akan membantu proses pendaftaran hingga pemasangan dan aktivasi internet selesai.",
     },
     {
       question: "2. Apakah layanan internet Mitracom tersedia di semua wilayah?",
@@ -90,7 +90,7 @@ function Units() {
     },
     {
       question: "4. Bagaimana cara membayar tagihan internet Mitracom?",
-      answer: "Anda dapat membayar tagihan melalui aplikasi **My Mitracom** atau menggunakan metode pembayaran yang tersedia. Informasi pembayaran akan diberikan oleh admin Mitracom. Jika mengalami kesulitan saat melakukan pembayaran, silakan hubungi admin kami.",
+      answer: "Anda dapat membayar tagihan melalui aplikasi My Mitracom atau menggunakan metode pembayaran yang tersedia. Informasi pembayaran akan diberikan oleh admin Mitracom. Jika mengalami kesulitan saat melakukan pembayaran, silakan hubungi admin kami.",
     },
     {
       question: "5. Berapa lama proses pemasangan internet setelah pendaftaran?",
@@ -151,9 +151,9 @@ function Units() {
       speed: '20 Mbps *',
       features: [
       "Home Broadband Kecepatan Tinggi",
-      "Tanpa Batas Kuota (Tanpa FUP)",
       "Unlimited Download & Upload",
-      "Ideal untuk 2 - 4 Perangkat",
+      "Cocok untuk Browsing",
+      "chatting, Sosial media",
       "Dukungan Teknis 24/7",
       "S&K Berlaku"
       ],
@@ -169,9 +169,9 @@ function Units() {
       speed: '30 Mbps *',
       features: [
         "Home Broadband Super Cepat",
-        "Tanpa Batas Kuota (Tanpa FUP)",
-        "Streaming Full HD Lancar",
-        "Ideal untuk 4 - 6 Perangkat",
+        "Streaming Full HD",
+        "Cocok untung Keluarga",
+        "Belajar Online",
         "Dukungan Teknis 24/7",
         "S&K Berlaku"
       ],
@@ -188,8 +188,8 @@ function Units() {
       features: [
         "Home Broadband Ultra Cepat",
         "Tanpa Batas Kuota (Tanpa FUP)",
-        "Gaming Rendah Latency & 4K Stream",
-        "Ideal untuk 6 - 10 Perangkat",
+        "Gaming & Streaming 4K",
+        "Meeting, Work from home",
         "Dukungan Teknis 24/7",
         "S&K Berlaku"
       ],
@@ -467,10 +467,10 @@ function Units() {
                   </div>
 
                   <div className="service-card-content">
-                    <span className="service-badge-pill">{srv.badge}</span>
-                    <h3 className="service-card-title">
+                    <center><span className="service-badge-pill">{srv.badge}</span></center>
+                    <h6 className="service-card-title">
                       <i className={srv.icon}></i> {srv.title}
-                    </h3>
+                    </h6>
                     <p className="service-card-desc">{srv.description}</p>
                     
                     <Link to={srv.path} className="service-card-btn">

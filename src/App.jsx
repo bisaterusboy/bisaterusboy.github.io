@@ -33,6 +33,7 @@ const WhatsAppFloat = () => {
       title="Hubungi Kami via WhatsApp"
       aria-label="Hubungi Kami via WhatsApp"
     >
+      {/* untuk button wa */}
       <div className="wa-float-btn">
         <div className="wa-content">
           <div className="wa-header">

@@ -230,35 +230,19 @@ const Footer = () => {
               © Copyright 2010 - {currentYear} <strong>PT. MITRACOM SOLUSI TEKNOLOGI</strong>. All Rights Reserved.
             </p>
             <ul className="footer-bottom-links">
-              <li>
-                <Link to="/" className="footer-bottom-link">
-                  Beranda
-                </Link>
-              </li>
-              <li className="footer-link-divider">•</li>
-              <li>
-                <Link to="/about" className="footer-bottom-link">
-                  Tentang Kami
-                </Link>
-              </li>
-              <li className="footer-link-divider">•</li>
-              <li>
-                <Link to="/services" className="footer-bottom-link">
-                  Layanan
-                </Link>
-              </li>
-              <li className="footer-link-divider">•</li>
-              <li>
-                <Link to="/contact" className="footer-bottom-link">
-                  Kontak
-                </Link>
-              </li>
               <li className="footer-link-divider">•</li>
               <li>
                 <Link to="/privacy-policy" className="footer-bottom-link">
                   Kebijakan Privasi
                 </Link>
               </li>
+               <ul className="footer-bottom-links"></ul>
+              <li>
+                <Link to="/about" className="footer-bottom-link">
+                  Tentang Kami
+                </Link>
+              </li>
+              <ul className="footer-bottom-links"></ul>
             </ul>
           </div>
         </div>
