@@ -12,12 +12,12 @@ import logo6 from "../assets/img/partner/tis.png";
 import logo7 from "../assets/img/partner/cyberplus.png";
 import logo8 from "../assets/img/partner/Komdigi.png";
 import logo9 from "../assets/img/partner/diskominfo.jpg";
-import logo10 from "../assets/img/partner/iforte.png";
+import logo10 from "../assets/img/partner/kingpolah.png";
 import logo11 from "../assets/img/partner/lintasarta.png";
 
 // partner kami 2
 import logoa from "../assets/img/partner/djp.png";
-import logob from "../assets/img/partner/kingpolah.png";
+import logob from "../assets/img/partner/bapenda.png";
 import logoc from "../assets/img/partner/Ditpolairud.png";
 import logod from "../assets/img/partner/easynet.png";
 import logoe from "../assets/img/partner/ionet.png";
@@ -26,7 +26,7 @@ import logog from "../assets/img/partner/Wifique.png";
 import logoh from "../assets/img/partner/polytama.png";
 import logoi from "../assets/img/partner/Devan.png";
 import logoj from "../assets/img/partner/rsud.png";
-import logok from "../assets/img/partner/fanet.png";
+import logok from "../assets/img/partner/dpmptsp.png";
 
 // partner kami 3
 import logo1a from "../assets/img/partner/Setda.png";
