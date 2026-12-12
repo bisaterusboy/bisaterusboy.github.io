@@ -148,7 +148,7 @@ function Units() {
       name: '',//nama layanan
       logo: 'a',
       price: 'Rp. 120.000',
-      speed: '20 Mbps *',
+      speed: '20 Mbps (Up to*)',
       features: [
       "Home Broadband Kecepatan Tinggi",
       "Unlimited Download & Upload",
@@ -166,7 +166,7 @@ function Units() {
       name: '',//nama layanan
       logo: 'b',
       price: 'Rp. 165.000',
-      speed: '30 Mbps *',
+      speed: '30 Mbps (Up to*) ',
       features: [
         "Home Broadband Super Cepat",
         "Streaming Full HD",
@@ -184,7 +184,7 @@ function Units() {
       name: '', //nama layanan
       logo: 'c',
       price: 'Rp. 199.000',
-      speed: '50 Mbps *',
+      speed: '50 Mbps (Up to*) ',
       features: [
         "Home Broadband Ultra Cepat",
         "Tanpa Batas Kuota (Tanpa FUP)",
@@ -202,7 +202,7 @@ function Units() {
       name: '',//nama layanan
       logo: 'd',
       price: 'Rp. 249.000',
-      speed: '100 Mbps *',
+      speed: '100 Mbps (Up to*)',
       features: [
         "Performa Maksimal Kelas Bisnis",
         "Tanpa Batas Kuota (Tanpa FUP)",

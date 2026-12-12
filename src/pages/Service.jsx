@@ -139,10 +139,11 @@ const internetPackages = [
     speedSub: "Up to*",
     features: [
       "Home Broadband Kecepatan Tinggi",
-      "Tanpa Batas Kuota (Tanpa FUP)",
       "Unlimited Download & Upload",
-      "Ideal untuk 2 - 4 Perangkat",
-      "Dukungan Teknis Siaga"
+      "Cocok untuk Browsing",
+      "chatting, Sosial media",
+      "Dukungan Teknis Siaga",
+      "S&K Berlaku"
     ],
     whatsapp: "https://wa.me/6287727999117?text=Hallo%20Mitracom,%20saya%20tertarik%20untuk%20berlangganan%20Paket%20Internet%20Classic%20(20%20Mbps)",
     popular: false
@@ -158,10 +159,11 @@ const internetPackages = [
     speedSub: "Up to*",
     features: [
       "Home Broadband Super Cepat",
-      "Tanpa Batas Kuota (Tanpa FUP)",
-      "Streaming Full HD Lancar",
-      "Ideal untuk 4 - 6 Perangkat",
-      "Dukungan CS & Teknisi Cepat"
+      "Streaming Full HD",
+      "Cocok untung Keluarga",
+      "Belajar Online",
+      "Dukungan Teknis 24/7",
+      "S&K Berlaku"
     ],
     whatsapp: "https://wa.me/6287727999117?text=Hallo%20Mitracom,%20saya%20tertarik%20untuk%20berlangganan%20Paket%20Internet%20Bronze%20(30%20Mbps)",
     popular: false
@@ -178,9 +180,10 @@ const internetPackages = [
     features: [
       "Home Broadband Ultra Cepat",
       "Tanpa Batas Kuota (Tanpa FUP)",
-      "Gaming Rendah Latency & 4K Stream",
-      "Ideal untuk 6 - 10 Perangkat",
-      "Prioritas Dukungan Teknis 24/7"
+      "Gaming & Streaming 4K",
+      "Meeting, Work from home",
+      "Dukungan Teknis 24/7",
+      "S&K Berlaku"
     ],
     whatsapp: "https://wa.me/6287727999117?text=Hallo%20Mitracom,%20saya%20tertarik%20untuk%20berlangganan%20Paket%20Internet%20Silver%20(50%20Mbps)",
     popular: true
@@ -199,7 +202,8 @@ const internetPackages = [
       "Tanpa Batas Kuota (Tanpa FUP)",
       "Download & Upload Berkas Berat Instan",
       "Banyak Perangkat Tanpa Hambatan",
-      "SLA & Monitoring VIP Dedicated"
+      "Dukungan Teknis 24/7",
+      "S&K Berlaku"
     ],
     whatsapp: "https://wa.me/6287727999117?text=Hallo%20Mitracom,%20saya%20tertarik%20untuk%20berlangganan%20Paket%20Internet%20Gold%20(100%20Mbps)",
     popular: false
