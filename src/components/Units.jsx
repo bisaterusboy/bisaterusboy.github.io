@@ -77,35 +77,35 @@ function Units() {
 
   const faqs = [
     {
-      question: "1. Bagaimana cara berlangganan internet Mitracom?",
+      question: "Bagaimana cara berlangganan internet Mitracom?",
       answer: "Pilih paket internet yang sesuai dengan kebutuhan Anda, lalu klik tombol Pesan Sekarang. Anda akan diarahkan ke WhatsApp admin Mitracom untuk melanjutkan pendaftaran. Admin kami akan membantu proses pendaftaran hingga pemasangan dan aktivasi internet selesai.",
     },
     {
-      question: "2. Apakah layanan internet Mitracom tersedia di semua wilayah?",
+      question: "Apakah layanan internet Mitracom tersedia di semua wilayah?",
       answer: "Saat ini, layanan internet Mitracom tersedia di wilayah Indramayu dan sekitarnya. Namun, ketersediaan jaringan bergantung pada lokasi Anda. Silakan hubungi admin kami untuk memastikan apakah jaringan Mitracom sudah tersedia di alamat Anda.",
     },
     {
-      question: "3. Apakah biaya pemasangan internet gratis?",
+      question: "Apakah biaya pemasangan internet gratis?",
       answer: "Ya, biaya instalasi awal gratis sesuai ketentuan yang berlaku. Untuk mengetahui informasi lebih lanjut mengenai pemasangan, silakan hubungi admin Mitracom.",
     },
     {
-      question: "4. Bagaimana cara membayar tagihan internet Mitracom?",
+      question: "Bagaimana cara membayar tagihan internet Mitracom?",
       answer: "Anda dapat membayar tagihan melalui aplikasi My Mitracom atau menggunakan metode pembayaran yang tersedia. Informasi pembayaran akan diberikan oleh admin Mitracom. Jika mengalami kesulitan saat melakukan pembayaran, silakan hubungi admin kami.",
     },
     {
-      question: "5. Berapa lama proses pemasangan internet setelah pendaftaran?",
+      question: "Berapa lama proses pemasangan internet setelah pendaftaran?",
       answer: "Setelah pendaftaran dan pengecekan ketersediaan jaringan selesai, Mitracom akan segera menjadwalkan pemasangan internet di lokasi Anda. Admin kami akan menginformasikan jadwal pemasangan agar layanan dapat segera digunakan setelah proses instalasi dan aktivasi selesai.",
     },
     {
-      question: "6. Apa yang harus dilakukan jika koneksi internet mengalami gangguan?",
+      question: "Apa yang harus dilakukan jika koneksi internet mengalami gangguan?",
       answer: "Jika internet Anda mengalami gangguan, silakan hubungi nomor layanan gangguan Mitracom. Sampaikan kendala yang dialami agar tim teknisi dapat membantu melakukan pengecekan dan penanganan.",
     },
     {
-      question: "7. Bagaimana jika terjadi kesalahan pembayaran atau ingin mengajukan pengembalian dana?",
+      question: "Bagaimana jika terjadi kesalahan pembayaran atau ingin mengajukan pengembalian dana?",
       answer: "Jika terjadi kesalahan pembayaran atau Anda ingin mengajukan pengembalian dana, silakan hubungi admin Mitracom dengan menyampaikan kendala dan informasi transaksi. Admin kami akan membantu memeriksa transaksi tersebut dan menginformasikan hasil pengecekan serta proses selanjutnya.",
     },
     {
-      question: "8. Bagaimana cara menghubungi Customer Service Mitracom?",
+      question: "Bagaimana cara menghubungi Customer Service Mitracom?",
       answer: "Anda dapat menghubungi Customer Service Mitracom melalui WhatsApp resmi yang tersedia di website. Tim kami siap membantu menjawab pertanyaan seputar paket internet, pendaftaran, pembayaran, maupun layanan Mitracom lainnya.",
     },
   ];
