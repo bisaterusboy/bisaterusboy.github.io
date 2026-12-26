@@ -8,6 +8,7 @@ import Disclaimer from "../pages/Disclaimer";
 import Sitemap from "../pages/Sitemap";
 import Contact from "../pages/Contact";
 import Iklan from "../pages/Iklan";
+import Pricelist from "./Pricelist";
 import Service from "../pages/Service";
 import NotFound from "../pages/NotFound";
 import PrivacyPolicy from "../pages/PrivacyPolicy";
@@ -45,7 +46,7 @@ const MainContent = () => {
           <Route path="/marketing" element={<Marketing />} />
           <Route path="/aplikasiweb" element={<Aplikasiweb />} />
           <Route path="/webdesign" element={<Webdesign />} />
-          <Route path="/pricelist" element={<Iklan />} />
+          <Route path="/pricelist" element={<Pricelist />} />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="/terms-of-service" element={<TermsOfService />} />
           <Route path="/*" element={<NotFound />} />

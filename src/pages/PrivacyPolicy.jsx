@@ -1,5 +1,6 @@
-
-import React from "react";
+import React, { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
+import "../assets/css/PrivacyPolicy.css";
 
 // Icon Component with fallback
 const Icon = ({ iconClass, size = "fs-6", fallback = "●" }) => (
@@ -16,124 +17,373 @@ const Icon = ({ iconClass, size = "fs-6", fallback = "●" }) => (
 
 function PrivacyPolicy() {
   return (
-    <section className="section-padding" style={{ backgroundColor: 'var(--bg-secondary)' }}>
-      <div className="container">
-        <div className="text-center mb-5">
-          <h2 className="section-title" style={{ color: 'var(--text-primary)' }}>Privacy Policy</h2>
-          <p className="section-subtitle" style={{ color: 'var(--text-secondary)' }}>
-            <a href="/">Home</a> / Privacy Policy
+    <div className="privacy-page">
+      <div className="privacy-ambient"></div>
+
+      {/* Header */}
+      <div className="privacy-header">
+        <div className="container">
+          <div className="privacy-breadcrumb">
+            <Link to="/">Home</Link>
+            <span>/</span>
+            <span className="current">Privacy Policy</span>
+          </div>
+          <div>
+            <span className="privacy-tag-badge">
+              <i className="bi bi-shield-lock-fill"></i> KEBIJAKAN PRIVASI
+            </span>
+          </div>
+          <h1 className="privacy-title">Kebijakan Privasi</h1>
+          <p className="privacy-subtitle">
+            Transparansi mengenai komitmen perlindungan data dan pemrosesan informasi pada layanan PT. Mitracom Solusi Teknologi
           </p>
         </div>
-        <div className="row justify-content-center">
-          <div className="col-lg-12">
-            <div className="card">
-              <div className="card-header">
-                <hr />
+      </div>
+
+      <div className="container privacy-content-wrap">
+        <div className="row g-4">
+          {/* Sticky Table of Contents (Desktop Sidebar) */}
+
+
+          {/* Main Privacy Policy Document */}
+          <div className="col-center-lg-8">
+            <div className="privacy-document-card">
+              {/* Introduction Callout */}
+              <div className="privacy-intro-box">
+                <p>
+                  <strong>PT. Mitracom Solusi Teknologi</strong> (“Mitracom” atau “Kami”) menghargai privasi setiap pengguna dan pelanggan. Kebijakan Privasi ini menjelaskan bagaimana Kami mengumpulkan, menggunakan, menyimpan, dan melindungi informasi pribadi ketika Anda mengakses website Mitracom, menggunakan layanan internet, maupun menggunakan aplikasi Mitracom Support.
+                  Dengan mengakses website atau menggunakan layanan Mitracom, Anda dianggap telah membaca dan memahami Kebijakan Privasi ini.
+                </p>
               </div>
-              <div className="card-body">
-                <h3 className="card-title">
-                  <span className="badge text-bg-secondary mt-4"><Icon iconClass="bi bi-shield-lock-fill" size="fs-2" /></span> Kebijakan Privasi
-                </h3>
-                <div className="mt-4 mb-4">
-                  <h6></h6>
-                  <p>PT. Mitracom Solusi Teknologi (“Mitracom”, “Kami”) menghargai privasi pengguna dan berkomitmen untuk melindungi informasi yang diproses melalui situs web Mitracom dan aplikasi Mitracom Support.</p>
+
+              {/* Section 2: Informasi yang Kami Kumpulkan */}
+              <div id="informasi-dikumpulkan" className="privacy-section-block">
+                <div className="privacy-section-header">
+                  <div className="section-icon-badge">
+                    <i className="bi bi-file-earmark-text"></i>
+                  </div>
+                  <h3 className="privacy-section-title">1. Informasi yang Kami Kumpulkan</h3>
                 </div>
-                <div className="mb-4">
-                  <h6>Mitracom Support</h6>
-                  <p>merupakan aplikasi internal yang digunakan oleh karyawan dan personel yang berwenang di PT. Mitracom Solusi Teknologi untuk mendukung kegiatan operasional perusahaan.
-Dengan menggunakan situs web dan/atau aplikasi Mitracom Support, Anda menyetujui pemrosesan informasi sebagaimana dijelaskan dalam Kebijakan Privasi ini.
-Informasi yang Kami Kumpulkan
-Kami dapat memproses informasi yang diperlukan untuk menjalankan layanan dan fungsi Mitracom Support, termasuk:
-Informasi akun yang diperlukan untuk proses login dan autentikasi;
-Informasi perangkat, seperti jenis perangkat, sistem operasi, versi aplikasi, dan informasi teknis lainnya yang diperlukan untuk menjalankan dan menjaga keamanan aplikasi;
-Data lokasi perangkat, apabila diperlukan oleh fitur tertentu dalam aplikasi; dan
-Informasi lain yang diberikan atau diproses melalui aplikasi untuk mendukung kegiatan operasional internal perusahaan.
-Kami berupaya membatasi pengumpulan informasi hanya pada data yang diperlukan untuk menjalankan fungsi aplikasi dan kebutuhan operasional perusahaan.</p>
-                <h6>Data Lokasi</h6>
-                  <p>Mitracom Support dapat mengakses data lokasi perangkat untuk mendukung fitur dan kegiatan operasional internal yang memerlukan informasi lokasi.
-Data lokasi dapat digunakan untuk mendukung kebutuhan operasional, seperti memastikan informasi lokasi tersedia untuk fungsi aplikasi yang memerlukannya.
-Akses terhadap data lokasi dilakukan berdasarkan izin yang diberikan melalui perangkat Android. Pengguna dapat melihat, mengatur, atau mencabut izin akses lokasi melalui pengaturan perangkat.
-Data lokasi tidak digunakan untuk tujuan di luar kebutuhan fungsi aplikasi dan operasional internal perusahaan.
-Cara Kami Menggunakan Informasi
-Informasi yang diproses melalui Mitracom Support dapat digunakan untuk:
-Menyediakan dan menjalankan fungsi aplikasi;
-Melakukan login dan autentikasi pengguna;
-Mendukung kegiatan operasional internal perusahaan;
-Mendukung fitur yang membutuhkan informasi lokasi;
-Menjaga keamanan, kestabilan, dan kinerja aplikasi;
-Melakukan pemeliharaan, perbaikan, dan pengembangan aplikasi; dan
-Menangani masalah teknis atau kebutuhan dukungan pengguna.
-Berbagi Informasi
-Informasi yang diproses melalui Mitracom Support digunakan untuk kebutuhan internal PT. Mitracom Solusi Teknologi.
-Kami tidak menjual informasi pribadi pengguna.
-Apabila diperlukan untuk menjalankan, memelihara, atau mengamankan aplikasi, informasi dapat diproses melalui sistem atau penyedia layanan teknologi yang digunakan oleh Mitracom. Akses terhadap informasi dibatasi sesuai kebutuhan dan tujuan layanan.</p>
+                <p className="privacy-paragraph">
+                  Kami dapat mengumpulkan informasi yang diperlukan untuk menyediakan layanan dan menjalankan kegiatan operasional, meliputi:
+                </p>
+                <p className="privacy-paragraph">
+                  <strong>a. Informasi Identitas dan Kontak</strong>
+                </p>
+                <ul className="privacy-list">
+                  <li className="privacy-list-item">
+                    <i className="bi bi-check-circle-fill"></i>
+                    <span>Informasi yang diberikan saat proses pendaftaran atau komunikasi dengan Mitracom, seperti nama, nomor telepon, alamat, dan informasi identitas lainnya yang diperlukan.</span>
+                  </li>
+                  <p className="privacy-paragraph">
+                  <strong>b. Informasi Layanan Pelanggan</strong>
+                </p>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-check-circle-fill"></i>
+                    <span>Informasi yang berkaitan dengan penggunaan layanan internet, seperti nomor pelanggan, paket berlangganan, alamat pemasangan, status layanan, dan riwayat permintaan bantuan</span>
+                  </li>
+                  <p className="privacy-paragraph">
+                  <strong>c. Informasi Transaksi dan Pembayaran</strong>
+                </p>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-check-circle-fill"></i>
+                    <span>Informasi terkait tagihan, riwayat pembayaran, status transaksi, serta informasi lain yang diperlukan untuk administrasi pembayaran layanan.</span>
+                  </li>
+                  <p className="privacy-paragraph">
+                  <strong>d. Informasi Teknis dan Perangkat</strong>
+                </p>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-check-circle-fill"></i>
+                    <span>Informasi teknis yang diperlukan untuk menjaga keamanan dan kelancaran layanan, seperti alamat IP, jenis perangkat, sistem operasi, browser, serta catatan aktivitas sistem.</span>
+                  </li>
+                  <p className="privacy-paragraph">
+                  <strong>e. Informasi Lokasi</strong>
+                </p>
+                <li className="privacy-list-item">
+                    <i className="bi bi-check-circle-fill"></i>
+                    <span>Informasi lokasi yang diperlukan oleh fitur tertentu pada aplikasi Mitracom Support untuk mendukung kegiatan operasional internal perusahaan.</span>
+                  </li>
+                </ul>
+                <p className="privacy-paragraph">
+                  Kami berupaya mengumpulkan informasi hanya sesuai kebutuhan pelayanan dan operasional Mitracom.
+                </p>
+              </div>
+
+              {/* Section 2: Informasi yang Kami Kumpulkan */}
+              <div id="informasi-dikumpulkan" className="privacy-section-block">
+                <div className="privacy-section-header">
+                  <div className="section-icon-badge">
+                    <i className="bi bi-file-earmark-text"></i>
+                  </div>
+                  <h3 className="privacy-section-title">2. Tujuan Penggunaan Informasi</h3>
                 </div>
-                {/* <div className="mb-4">
-                  <h6>Cara Kami Menggunakan Informasi Anda</h6>
-                  <ul style={{ paddingLeft: '1.2rem' }}>
-                    <li>Mengoperasikan dan memelihara situs web</li>
-                    <li>Memahami dan menganalisis penggunaan situs</li>
-                    <li>Meningkatkan, mempersonalisasi, dan memperluas situs</li>
-                    <li>Mengirim email dan promosi</li>
-                    <li>Memberikan layanan pelanggan</li>
-                    <li>Mendeteksi dan mencegah penipuan</li>
-                  </ul>
-                </div> */}
-                <div className="mb-4">
-                  <h6>Penyimpanan dan Keamanan Data</h6>
-                  <p>Kami menerapkan langkah-langkah keamanan yang wajar untuk melindungi informasi dari akses, penggunaan, perubahan, pengungkapan, atau pemrosesan yang tidak sah.
-Informasi disimpan selama diperlukan untuk menjalankan fungsi aplikasi, mendukung kebutuhan operasional perusahaan, atau memenuhi kewajiban hukum yang berlaku.</p>
+                <p className="privacy-paragraph">
+                  Informasi yang Kami kumpulkan dapat digunakan untuk:
+                </p>
+                <ul className="privacy-list">
+                  <li className="privacy-list-item">
+                    <i className="bi bi-check-circle-fill"></i>
+                    <span>Memproses pendaftaran dan permintaan berlangganan layanan internet.</span>
+                  </li>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-check-circle-fill"></i>
+                    <span>Melakukan pengecekan ketersediaan jaringan dan proses pemasangan.</span>
+                  </li>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-check-circle-fill"></i>
+                    <span>Mengelola akun dan informasi pelanggan.</span>
+                  </li>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-check-circle-fill"></i>
+                    <span>Mengelola tagihan, pembayaran, dan pencatatan transaksi.</span>
+                  </li>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-check-circle-fill"></i>
+                    <span>Menyampaikan informasi terkait layanan, tagihan, dan pemberitahuan penting.</span>
+                  </li>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-check-circle-fill"></i>
+                    <span>Memberikan bantuan pelanggan serta menangani keluhan dan gangguan teknis.</span>
+                  </li>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-check-circle-fill"></i>
+                    <span>Menjaga keamanan, kestabilan, dan kinerja sistem.</span>
+                  </li>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-check-circle-fill"></i>
+                    <span>Melakukan pemeliharaan serta pengembangan layanan.</span>
+                  </li>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-check-circle-fill"></i>
+                    <span>Memenuhi kewajiban sesuai peraturan perundang-undangan.</span>
+                  </li>
+                </ul>
+              </div>
+
+              {/* Section 1: Mitracom Support */}
+              <div id="mitracom-support" className="privacy-section-block">
+                <div className="privacy-section-header">
+                  <div className="section-icon-badge">
+                    <i className="bi bi-app-indicator"></i>
+                  </div>
+                  <h3 className="privacy-section-title">3. Penggunaan Informasi pada Aplikasi Mitracom Support</h3>
                 </div>
-                <div className="mb-4">
-                  <h6>Izin Aplikasi</h6>
-                  <p>Mitracom Support dapat meminta izin tertentu pada perangkat Android untuk menjalankan fungsi aplikasi.
-Salah satu izin yang dapat digunakan adalah akses lokasi, yang diperlukan oleh fitur tertentu dalam aplikasi untuk mendukung kebutuhan operasional.
-Pengguna dapat melihat dan mengatur izin aplikasi melalui pengaturan perangkat Android. Menonaktifkan izin tertentu dapat menyebabkan fitur yang membutuhkan izin tersebut tidak dapat berfungsi secara optimal.</p>
+                <p className="privacy-paragraph">
+                  Mitracom Support (MSupport) merupakan aplikasi internal yang digunakan oleh karyawan dan personel berwenang di PT Mitracom Solusi Teknologi untuk mendukung kegiatan operasional perusahaan.
+                </p>
+                <p className="privacy-paragraph">
+                  Aplikasi ini dapat menggunakan informasi akun untuk proses login dan verifikasi pengguna, informasi perangkat, data lokasi apabila diperlukan oleh fitur tertentu, serta informasi lain yang mendukung kegiatan operasional internal.
+                </p>
+                <div className="privacy-callout">
+                  <i className="bi bi-info-circle-fill privacy-callout-icon"></i>
+                  <p className="privacy-callout-text">
+                    Akses terhadap fitur dan informasi aplikasi dibatasi sesuai kebutuhan pekerjaan dan kewenangan masing-masing pengguna.
+                  </p>
                 </div>
-                <div className="mb-4">
-                  <h6>Penggunaan Internal</h6>
-                  <p>Mitracom Support ditujukan untuk penggunaan internal oleh karyawan dan personel yang berwenang di PT. Mitracom Solusi Teknologi.
-Informasi yang diproses melalui aplikasi digunakan untuk mendukung kegiatan dan kebutuhan pekerjaan serta operasional perusahaan.</p>
+              </div>
+
+              {/* Section 3: Data Lokasi */}
+              <div id="data-lokasi" className="privacy-section-block">
+                <div className="privacy-section-header">
+                  <div className="section-icon-badge">
+                    <i className="bi bi-geo-alt"></i>
+                  </div>
+                  <h3 className="privacy-section-title">4. Penggunaan Data Lokasi</h3>
                 </div>
-                <div className="mb-4">
-                  <h6>Hak Pengguna</h6>
-                  <p>Pengguna dapat meminta informasi mengenai pemrosesan data pribadi melalui Mitracom Support atau menyampaikan pertanyaan terkait privasi kepada Kami melalui kontak yang tersedia.
-Pengguna juga dapat mengatur izin akses aplikasi, termasuk izin lokasi, melalui pengaturan perangkat Android.
-Perubahan Kebijakan Privasi
-Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu untuk menyesuaikan dengan perubahan aplikasi, layanan, kebutuhan operasional, atau ketentuan yang berlaku.
-Perubahan akan ditampilkan pada halaman ini dengan mencantumkan tanggal pembaruan terbaru.</p>
+                <p className="privacy-paragraph">
+                  Aplikasi Mitracom Support dapat mengakses data lokasi perangkat apabila diperlukan oleh fitur tertentu untuk mendukung kegiatan operasional internal perusahaan.
+                </p>
+                <p className="privacy-paragraph">
+                  Akses lokasi dilakukan berdasarkan izin yang diberikan oleh pengguna melalui perangkat Android. Pengguna dapat melihat dan mengatur izin akses lokasi melalui pengaturan perangkat masing-masing.
+                </p>
+                <div className="privacy-callout">
+                  <i className="bi bi-shield-exclamation privacy-callout-icon"></i>
+                  <p className="privacy-callout-text">
+                    Data lokasi digunakan hanya untuk mendukung fungsi aplikasi dan kebutuhan operasional internal Mitracom. 
+                    Apabila izin lokasi dinonaktifkan, fitur aplikasi yang memerlukan akses lokasi mungkin tidak dapat berfungsi secara optimal.
+                  </p>
                 </div>
-                {/* <div className="mb-4">
-                  <h6>Hak Privasi CCPA</h6>
-                  <p>Pengguna California berhak meminta detail data pribadi, meminta penghapusan, atau meminta agar data tidak dijual.</p>
-                </div> */}
-                {/* <div className="mb-4">
-                  <h6>Hak Perlindungan Data GDPR</h6>
-                  <ul style={{ paddingLeft: '1.2rem' }}>
-                    <li>Mengakses data pribadi Anda</li>
-                    <li>Memperbaiki data yang tidak akurat</li>
-                    <li>Menghapus data Anda</li>
-                    <li>Membatasi pemrosesan data</li>
-                    <li>Menolak pemrosesan data</li>
-                    <li>Memindahkan data ke organisasi lain</li>
-                  </ul>
-                </div> */}
-                <div className="mb-4">
-                  <h6>Hubungi Kami</h6>
-                  <p>Jika Anda memiliki pertanyaan atau permintaan terkait Kebijakan Privasi atau pemrosesan informasi melalui Mitracom Support, </p>
+              </div>
+
+              {/* Section 4: Cara Kami Menggunakan Informasi */}
+              <div id="penggunaan-informasi" className="privacy-section-block">
+                <div className="privacy-section-header">
+                  <div className="section-icon-badge">
+                    <i className="bi bi-gear"></i>
+                  </div>
+                  <h3 className="privacy-section-title">5. Pembagian Informasi kepada Pihak Lain</h3>
                 </div>
-                <div className="mb-4">
-                  <h6>PT. MITRACOM SOLUSI TEKNOLOGI</h6>
-                  Website: <a href="https://mitracom.id/" target="_blank" rel="noopener noreferrer">https://mitracom.id/</a><br></br>
-                  Email: <a href="mailto:info@mitracom.id">info@mitracom.id</a>
-                  <p>Kebijakan Privasi ini berlaku untuk penggunaan situs web Mitracom dan aplikasi Mitracom Support.</p>
+                <p className="privacy-paragraph">
+                  Mitracom tidak menjual informasi pribadi pelanggan kepada pihak lain.
+                  Informasi dapat diberikan secara terbatas kepada pihak lain apabila diperlukan untuk:
+                </p>
+                <ul className="privacy-list">
+                  <li className="privacy-list-item">
+                    <i className="bi bi-arrow-right-circle-fill"></i>
+                    <span>Menyediakan dan menjalankan fungsi aplikasi;</span>
+                  </li>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-arrow-right-circle-fill"></i>
+                    <span>Mendukung penyediaan dan pemeliharaan layanan.</span>
+                  </li>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-arrow-right-circle-fill"></i>
+                    <span>Memproses transaksi melalui penyedia layanan pembayaran.</span>
+                  </li>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-arrow-right-circle-fill"></i>
+                    <span>Mendukung kebutuhan sistem, komunikasi, dan infrastruktur teknologi.</span>
+                  </li>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-arrow-right-circle-fill"></i>
+                    <span>Memenuhi kewajiban hukum atau permintaan resmi dari pihak berwenang.</span>
+                  </li>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-arrow-right-circle-fill"></i>
+                    <span>Menangani kebutuhan operasional yang berkaitan langsung dengan layanan pelanggan.</span>
+                  </li>
+                  <p className="privacy-paragraph">
+                  Pemberian informasi kepada pihak lain dilakukan sesuai kebutuhan layanan dan ketentuan yang berlaku.
+                </p>
+                </ul>
+              </div>
+
+              {/* Section 5: Berbagi Informasi */}
+              <div id="berbagi-informasi" className="privacy-section-block">
+                <div className="privacy-section-header">
+                  <div className="section-icon-badge">
+                    <i className="bi bi-share"></i>
+                  </div>
+                  <h3 className="privacy-section-title">6. Penyimpanan dan Keamanan Informasi</h3>
+                </div>
+                <p className="privacy-paragraph">
+                  Mitracom menerapkan langkah-langkah pengamanan teknis dan administratif untuk melindungi informasi dari akses, penggunaan, perubahan, atau penyebaran tanpa izin.
+                </p>
+                <p className="privacy-paragraph">
+                  Informasi disimpan selama masih diperlukan untuk keperluan pelayanan, kegiatan operasional, penyelesaian transaksi, dan pemenuhan kewajiban hukum.
+                </p>
+                <p className="privacy-paragraph">
+                  Apabila informasi sudah tidak diperlukan, penghapusan atau pengelolaannya dilakukan sesuai ketentuan penyimpanan data yang berlaku.
+                </p>
+              </div>
+
+              {/* Section 4: Cara Kami Menggunakan Informasi */}
+              <div id="penggunaan-informasi" className="privacy-section-block">
+                <div className="privacy-section-header">
+                  <div className="section-icon-badge">
+                    <i className="bi bi-gear"></i>
+                  </div>
+                  <h3 className="privacy-section-title">7. Hak Pengguna dan Pelanggan</h3>
+                </div>
+                <p className="privacy-paragraph">
+                  Pengguna dan pelanggan dapat mengajukan permintaan terkait informasi pribadi yang dikelola oleh Mitracom, termasuk:
+                </p>
+                <ul className="privacy-list">
+                  <li className="privacy-list-item">
+                    <i className="bi bi-arrow-right-circle-fill"></i>
+                    <span>Meminta informasi mengenai penggunaan data pribadi.</span>
+                  </li>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-arrow-right-circle-fill"></i>
+                    <span>Meminta akses untuk melihat data pribadi yang dimiliki Mitracom.</span>
+                  </li>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-arrow-right-circle-fill"></i>
+                    <span>Meminta perbaikan atau pembaruan informasi yang tidak sesuai.</span>
+                  </li>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-arrow-right-circle-fill"></i>
+                    <span>Menghentikan persetujuan penggunaan data apabila penggunaan tersebut didasarkan pada persetujuan.</span>
+                  </li>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-arrow-right-circle-fill"></i>
+                    <span>Meminta penghapusan data pribadi sesuai ketentuan yang berlaku.</span>
+                  </li>
+                  <li className="privacy-list-item">
+                    <i className="bi bi-arrow-right-circle-fill"></i>
+                    <span>Menyampaikan keberatan atau keluhan terkait penggunaan informasi pribadi.</span>
+                  </li>
+                  <p className="privacy-paragraph">
+                  Permintaan dapat disampaikan melalui kontak resmi Mitracom. Kami dapat melakukan pemeriksaan identitas sebelum memproses permintaan tersebut.
+                </p>
+                </ul>
+              </div>
+
+              {/* Section 7: Izin Aplikasi */}
+              <div id="izin-aplikasi" className="privacy-section-block">
+                <div className="privacy-section-header">
+                  <div className="section-icon-badge">
+                    <i className="bi bi-phone"></i>
+                  </div>
+                  <h3 className="privacy-section-title">8. Tautan ke Situs Pihak Ketiga</h3>
+                </div>
+                <p className="privacy-paragraph">
+                  Website Mitracom dapat memuat tautan menuju website atau layanan pihak ketiga. Kebijakan Privasi ini tidak berlaku untuk website pihak ketiga tersebut.
+                </p>
+                <p className="privacy-paragraph">
+                  Kami menyarankan pengguna untuk membaca kebijakan privasi masing-masing pihak sebelum menggunakan layanan mereka.
+                </p>
+              </div>
+
+              
+              {/* Section 10: Perubahan Kebijakan Privasi */}
+              <div id="perubahan-kebijakan" className="privacy-section-block">
+                <div className="privacy-section-header">
+                  <div className="section-icon-badge">
+                    <i className="bi bi-clock-history"></i>
+                  </div>
+                  <h3 className="privacy-section-title">9. Perubahan Kebijakan Privasi</h3>
+                </div>
+                <p className="privacy-paragraph">
+                  Mitracom dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu untuk menyesuaikan dengan perubahan layanan, sistem, kegiatan operasional, maupun peraturan yang berlaku.
+                </p>
+                <p className="privacy-paragraph">
+                  Setiap perubahan akan ditampilkan pada halaman ini dengan mencantumkan tanggal pembaruan terbaru.
+                </p>
+              </div>
+
+              {/* Section 11: Hubungi Kami */}
+              <div id="hubungi-kami" className="privacy-section-block">
+                <div className="privacy-section-header">
+                  <div className="section-icon-badge">
+                    <i className="bi bi-envelope"></i>
+                  </div>
+                  <h3 className="privacy-section-title">10. Hubungi Kami</h3>
+                </div>
+                <p className="privacy-paragraph">
+                  Apabila Anda memiliki pertanyaan, permintaan, atau keluhan terkait Kebijakan Privasi maupun penggunaan informasi pribadi, silakan menghubungi Mitracom melalui kontak resmi yang tersedia di website.
+                </p>
+
+                <div className="privacy-contact-box">
+                  <h5>PT. MITRACOM SOLUSI TEKNOLOGI</h5>
+                  <div className="privacy-contact-item">
+                    <i className="bi bi-globe"></i>
+                    <span>
+                      Website:{" "}
+                      <a href="https://mitracom.id/" target="_blank" rel="noopener noreferrer">
+                        https://mitracom.id/
+                      </a>
+                    </span>
+                  </div>
+                  <div className="privacy-contact-item">
+                    <i className="bi bi-envelope-fill"></i>
+                    <span>
+                      Email:{" "}
+                      <a href="mailto:info@mitracom.id">
+                        info@mitracom.id
+                      </a>
+                    </span>
+                  </div>
+                  <p className="mt-3 mb-0" style={{ fontSize: "0.88rem", color: "var(--text-secondary)" }}>
+                    Kebijakan Privasi ini berlaku untuk penggunaan website Mitracom, layanan internet Mitracom, dan aplikasi Mitracom Support.
+                  </p>
                 </div>
               </div>
             </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
   );
 }
 

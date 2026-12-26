@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import "../assets/css/priceList.css";
 import '../assets/css/PathnetSlider.css';
+import Pricelist from './Pricelist';
 // partner kami 1
 import logo1 from "../assets/img/partner/apjii.png";
 import logo2 from "../assets/img/partner/hsp.png";
@@ -75,6 +76,7 @@ function Units() {
   const [addressQuery, setAddressQuery] = useState('');
   const [coverageStatus, setCoverageStatus] = useState('');
   const [checking, setChecking] = useState(false);
+  const [openFaq, setOpenFaq] = useState(null);
 
   const handleCoverageCheck = (event) => {
     event.preventDefault();
@@ -119,7 +121,41 @@ function Units() {
     }
   ];
 
-
+  // --- FAQ ---------
+    const faqs = [
+    {
+      question: "Bagaimana cara berlangganan internet Mitracom?",
+      answer: "Pilih paket internet yang sesuai dengan kebutuhan Anda, lalu klik tombol Pesan Sekarang. Anda akan diarahkan ke WhatsApp admin Mitracom untuk melanjutkan pendaftaran. Admin kami akan membantu proses pendaftaran hingga pemasangan dan aktivasi internet selesai.",
+    },
+    {
+      question: "Apakah layanan internet Mitracom tersedia di semua wilayah?",
+      answer: "Saat ini, layanan internet Mitracom tersedia di wilayah Indramayu dan sekitarnya. Namun, ketersediaan jaringan bergantung pada lokasi Anda. Silakan hubungi admin kami untuk memastikan apakah jaringan Mitracom sudah tersedia di alamat Anda.",
+    },
+    {
+      question: "Apakah biaya pemasangan internet gratis?",
+      answer: "Ya, biaya instalasi awal gratis sesuai ketentuan yang berlaku. Untuk mengetahui informasi lebih lanjut mengenai pemasangan, silakan hubungi admin Mitracom.",
+    },
+    {
+      question: "Bagaimana cara membayar tagihan internet Mitracom?",
+      answer: "Anda dapat membayar tagihan melalui aplikasi My Mitracom atau menggunakan metode pembayaran yang tersedia. Informasi pembayaran akan diberikan oleh admin Mitracom. Jika mengalami kesulitan saat melakukan pembayaran, silakan hubungi admin kami.",
+    },
+    {
+      question: "Berapa lama proses pemasangan internet setelah pendaftaran?",
+      answer: "Setelah pendaftaran dan pengecekan ketersediaan jaringan selesai, Mitracom akan segera menjadwalkan pemasangan internet di lokasi Anda. Admin kami akan menginformasikan jadwal pemasangan agar layanan dapat segera digunakan setelah proses instalasi dan aktivasi selesai.",
+    },
+    {
+      question: "Apa yang harus dilakukan jika koneksi internet mengalami gangguan?",
+      answer: "Jika internet Anda mengalami gangguan, silakan hubungi nomor layanan gangguan Mitracom. Sampaikan kendala yang dialami agar tim teknisi dapat membantu melakukan pengecekan dan penanganan.",
+    },
+    {
+      question: "Bagaimana jika terjadi kesalahan pembayaran atau ingin mengajukan pengembalian dana?",
+      answer: "Jika terjadi kesalahan pembayaran atau Anda ingin mengajukan pengembalian dana, silakan hubungi admin Mitracom dengan menyampaikan kendala dan informasi transaksi. Admin kami akan membantu memeriksa transaksi tersebut dan menginformasikan hasil pengecekan serta proses selanjutnya.",
+    },
+    {
+      question: "Bagaimana cara menghubungi Customer Service Mitracom?",
+      answer: "Anda dapat menghubungi Customer Service Mitracom melalui WhatsApp resmi yang tersedia di website. Tim kami siap membantu menjawab pertanyaan seputar paket internet, pendaftaran, pembayaran, maupun layanan Mitracom lainnya.",
+    },
+  ];
 
   // --- Services Section ---
   const services = [
@@ -154,10 +190,10 @@ function Units() {
   const packages = [
     {
       id: 1,
-      name: '',//nama layanan
+      name: 'CLASSIC',//nama layanan
       logo: 'a',
-      price: 'Rp. 120.000,-',
-      speed: '',//kecepatan layanan
+      price: '20 Mbps',
+      speed: 'Speed up to',//kecepatan layanan
       features: [
         'Home Broadband',
         'Up To 20 Mbps',
@@ -204,7 +240,7 @@ function Units() {
       ],
       whatsapp: 'https://wa.me/6287727999117?text=Hallo, saya tertarik ingin memesan layanan Silver',
       color: 'accent',
-      popular: true
+      popular: false
     },
     {
       id: 4,
@@ -332,146 +368,14 @@ function Units() {
 
   return (
     <div className="wrapper" style={{ backgroundColor: 'var(--bg-primary)', color: 'var(--text-primary)' }}>
-      <section id="plans" className="section-padding">
+      <section id="plans" className="pt-5 pb-0">
         <div className="container">
           <div className="text-center mb-4">
             <h2 className="section-title">Paket Internet</h2>
             <p className="section-subtitle">Home Broadband</p>
           </div>
-          <div className="row g-4">
-            {packages.map((pkg) => (
-              <div key={pkg.id} className="col-lg-3 col-md-6">
-                <div 
-                  className={`h-100 p-4 rounded-4 border position-relative ${pkg.popular ? 'popular-card' : ''}`} 
-                  style={{ 
-                    background: pkg.popular 
-                      ? 'linear-gradient(172deg, rgba(212, 211, 208, 1) -5%, rgba(119, 119, 111, 1) 80%)' 
-                      : pkg.id === 1 
-                        ? 'linear-gradient(135deg, rgba(31, 122, 175, 1) 0%, rgba(13, 35, 59, 1) 100%)'
-                        : pkg.id === 2
-                          // ? 'linear-gradient(135deg, rgb(215 161 0) 0%, rgb(255 190 0) 100%)'
-                          ? 'linear-gradient(135deg, rgb(128, 74, 0) 0%, rgba(168, 81, 0, 1) 100%)'
-                          // : 'linear-gradient(135deg, rgb(255, 191, 0) 0%, rgba(168, 81, 0, 1) 100%)',
-                          : 'linear-gradient(10deg, rgb(255, 191, 0) 0%, rgb(193 146 1) 100%)',
-                    border: pkg.popular ? '3px solid #584747ff' : '2px solid rgba(255,255,255,0.3)',
-                    transform: pkg.popular ? 'scale(1.05)' : 'scale(1)',
-                    boxShadow: pkg.popular 
-                      ? '0 15px 35px rgba(102, 126, 234, 0.4), 0 5px 15px rgba(0,0,0,0.1)' 
-                      : '0 8px 25px rgba(0, 0, 0, 0.15), 0 3px 10px rgba(0,0,0,0.1)',
-                    color: 'white',
-                    transition: 'all 0.3s ease'
-                  }}
-                >
-                  {pkg.popular && (
-                    <div className="position-absolute top-0 start-50 translate-middle-x" style={{ transform: 'translateX(-50%) translateY(-50%)' }}>
-                      <span className="badge bg-warning text-dark px-4 py-2 rounded-pill fw-bold shadow-lg" style={{ fontSize: '1.2rem' }}>
-                        🔥 TERPOPULER
-                      </span>
-                    </div>
-                  )}
-                  
-                  <div className="text-center mt-2">
-                    <div className="position-relative d-inline-block">
-                      {/* Main Logo from assets/img */}
-                      <div className="d-inline-flex align-items-center justify-content-center mt-3" style={{
-                        width: '130px',
-                        height: '130px',
-                        background: 'rgba(255,255,255,0.15)',
-                        borderRadius: '50%',
-                        backdropFilter: 'blur(10px)',
-                        border: '2px solid rgba(255,255,255,0.3)',
-                        boxShadow: '0 8px 32px rgba(0,0,0,0.1)',
-                        transition: 'all 0.3s ease',
-                        cursor: 'pointer',
-                        overflow: 'hidden'
-                      }}
-                      >
-                        <img className='rounded-circle'
-                          src={
-                            pkg.id === 1 ? eslog1 : 
-                            pkg.id === 2 ? eslog2 : 
-                            pkg.id === 3 ? eslog3 : 
-                            eslog4
-                          }
-                          alt={`${pkg.name} Logo`}
-                          style={{
-                            width: '100%',
-                            height: '',
-                            objectFit: 'contain',
-                            transition: 'all 0.3s ease'
-                          }}
-                        />
-                      </div>                  
-                    </div>
-                  </div>
-                  
-                  <div className="d-flex justify-content-center mb-3">
-                    <span className="badge rounded-pill px-4 py-2 fw-bold" style={{ 
-                      background: 'rgba(255,255,255,0.2)', 
-                      color: 'white',
-                      backdropFilter: 'blur(10px)',
-                      fontSize:'1.5rem',
-                      border: '1px solid rgba(255,255,255,0.3)'
-                    }}>
-                      {pkg.name} 
-                    </span>
-                  </div>
-                                    {/* Logo Section */}
-
-                  <div className="text-center my-4">
-                    <div className="display-6 fw-bold mb-1" style={{ 
-                      color: 'white',
-                      textShadow: '2px 2px 4px rgba(0,0,0,0.3)'
-                    }}>
-                      {pkg.speed.replace(' (Up to*)', '')}
-                    </div>
-                    {/* <div className="small" style={{ color: 'rgba(255,255,255,0.8)' }}>Kecepatan hingga</div> */}
-                  </div>
-                  <div className="text-center mb-4">
-                    <div className="h2 fw-bold mb-0" style={{ 
-                      color: 'white',
-                      textShadow: '2px 2px 4px rgba(0,0,0,0.3)'
-                    }}>
-                      {pkg.price}
-                    </div>
-                    <div className="small" style={{ color: 'rgba(255,255,255,0.8)' }}></div>
-                  </div>
-                  <ul className="text-center mb-4">
-                    {pkg.features.map((feature, featureIndex) => (
-                      <li key={featureIndex} className="d-flex align-items-center mb-3">
-                        <span className="me-3" style={{ color: '#4ade80', fontSize: '1.2rem' }}>
-                          <Icon iconClass="bi bi-check-circle-fill" />
-                        </span>
-                        <span className="small" style={{ color: 'rgba(255,255,255,0.9)' }}>{feature}</span>
-                      </li>
-                    ))}
-                  </ul>
-                  <a href={pkg.whatsapp} className="btn w-100 rounded-pill fw-bold py-3" 
-                     style={{ 
-                       background: pkg.popular 
-                         ? 'linear-gradient(45deg, #ffd700, #ffed4e)' 
-                         : 'linear-gradient(45deg, #ffffff, #f8f9fa)',
-                       color: pkg.popular ? '#000' : '#333',
-                       border: 'none',
-                       boxShadow: '0 4px 15px rgba(0,0,0,0.2)',
-                       transition: 'all 0.3s ease'
-                     }}
-                     onMouseOver={(e) => {
-                       e.target.style.transform = 'translateY(-2px)';
-                     }}
-                     onMouseOut={(e) => {
-                       e.target.style.transform = 'translateY(0)';
-                     }}
-                     target="_blank" 
-                     rel="noopener noreferrer">
-                    <Icon iconClass="bi bi-whatsapp" />
-                    <span className="ms-2">Pesan Sekarang</span>
-                  </a>
-                </div>
-              </div>
-            ))}
-          </div>
         </div>
+        <Pricelist />
       </section>
 
 
@@ -572,6 +476,100 @@ function Units() {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ Section */}
+      <section className="py-5" style={{ backgroundColor: '#f8fafc' }}>
+        <div className="container">
+          <div className="text-center mb-5">
+            <span
+              className="badge rounded-pill px-3 py-2 mb-2 fw-semibold"
+              style={{
+                backgroundColor: 'rgba(13, 110, 253, 0.1)',
+                color: '#0d6efd',
+                letterSpacing: '0.5px'
+              }}
+            >
+              <Icon iconClass="bi bi-question-circle-fill" />
+              <span className="ms-2">PUSAT BANTUAN</span>
+            </span>
+            <h2 className="fw-bold mb-2" style={{ color: '#0f172a' }}>
+              Sering Ditanyakan (FAQ)
+            </h2>
+            <p className="text-secondary mb-0">
+              Temukan jawaban cepat seputar pendaftaran, instalasi, pembayaran, dan layanan internet Mitracom.
+            </p>
+          </div>
+
+          <div className="d-flex flex-column gap-3 mx-auto" style={{ maxWidth: '860px' }}>
+            {faqs.map((faq, idx) => {
+              const isOpen = openFaq === idx;
+              return (
+                <div
+                  key={idx}
+                  className="bg-white rounded-4 overflow-hidden"
+                  style={{
+                    border: isOpen ? '1px solid #0d6efd' : '1px solid #e2e8f0',
+                    boxShadow: isOpen
+                      ? '0 10px 25px rgba(13, 110, 253, 0.08)'
+                      : '0 2px 8px rgba(15, 23, 42, 0.04)',
+                    transition: 'all 0.25s ease'
+                  }}
+                >
+                  <button
+                    type="button"
+                    className="w-100 btn text-start d-flex justify-content-between align-items-center px-4 py-3 fw-semibold border-0 bg-transparent"
+                    style={{ color: isOpen ? '#0d6efd' : '#1e293b' }}
+                    onClick={() => setOpenFaq(isOpen ? null : idx)}
+                    aria-expanded={isOpen}
+                  >
+                    <div className="d-flex align-items-center gap-3 pe-3">
+                      <span
+                        className="d-inline-flex align-items-center justify-content-center rounded-circle flex-shrink-0 fw-bold small"
+                        style={{
+                          width: '32px',
+                          height: '32px',
+                          backgroundColor: isOpen ? '#0d6efd' : '#f1f5f9',
+                          color: isOpen ? '#ffffff' : '#475569',
+                          transition: 'all 0.25s ease'
+                        }}
+                      >
+                        {idx + 1}
+                      </span>
+                      <span>{faq.question}</span>
+                    </div>
+                    <span
+                      className="d-inline-flex align-items-center justify-content-center rounded-circle flex-shrink-0"
+                      style={{
+                        width: '30px',
+                        height: '30px',
+                        backgroundColor: isOpen ? 'rgba(13, 110, 253, 0.1)' : '#f8fafc',
+                        color: isOpen ? '#0d6efd' : '#64748b'
+                      }}
+                    >
+                      <Icon
+                        iconClass={isOpen ? "bi bi-chevron-up" : "bi bi-chevron-down"}
+                        size="fs-6"
+                      />
+                    </span>
+                  </button>
+                  {isOpen && (
+                    <div
+                      className="px-4 pb-4 pt-2 text-secondary"
+                      style={{
+                        borderTop: '1px solid #f1f5f9',
+                        paddingLeft: '4.25rem',
+                        lineHeight: '1.65'
+                      }}
+                    >
+                      {faq.answer}
+                    </div>
+                  )}
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>
